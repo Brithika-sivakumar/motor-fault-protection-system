@@ -11,6 +11,7 @@ It also gives a local alarm (buzzer + red LED) and reports the event to the clou
 ![IDE](https://img.shields.io/badge/IDE-STM32CubeIDE-blue)
 ![IoT](https://img.shields.io/badge/IoT-ESP32%20%2B%20ThingSpeak-orange)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
+![Hardware setup](docs/images/setup.jpg)
 
 ---
 
