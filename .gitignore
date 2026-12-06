@@ -1,0 +1,30 @@
+# ---- Secrets (never commit) ----
+esp32-firmware/**/secrets.h
+
+# ---- STM32CubeIDE build output ----
+stm32-firmware/Debug/
+stm32-firmware/Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+*.hex
+*.bin
+*.launch
+
+# ---- Eclipse / IDE workspace ----
+.metadata/
+RemoteSystemsTempFiles/
+.vscode/
+.idea/
+
+# ---- Arduino build output ----
+esp32-firmware/**/build/
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+desktop.ini
