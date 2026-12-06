@@ -20,9 +20,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
----------------------------------------------------------------------------
-Third-party components keep their own licenses:
-  - STM32F1 HAL driver      : stm32-firmware/Drivers/STM32F1xx_HAL_Driver/LICENSE.txt (BSD-3-Clause)
-  - CMSIS                   : stm32-firmware/Drivers/CMSIS/LICENSE.txt (Apache-2.0)
-  - CMSIS Device STM32F1xx  : stm32-firmware/Drivers/CMSIS/Device/ST/STM32F1xx/LICENSE.txt
-  - FreeRTOS Kernel V10.3.1 : stm32-firmware/Middlewares/Third_Party/FreeRTOS/Source/LICENSE (MIT)
